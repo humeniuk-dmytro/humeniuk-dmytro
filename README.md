@@ -1,16 +1,17 @@
-## Hi there 👋
+### Hi, I'm Dmytro 👋
 
-<!--
-**humeniuk-dmytro/humeniuk-dmytro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Python Developer based in Riga, Latvia.
+Transitioning into software engineering after CS degree (NAU) and now MSc in AI Systems (VNTU).
 
-Here are some ideas to get you started:
+**Currently learning**
+- Python (Mate Academy curriculum)
+- FastAPI, Django REST Framework
+- Docker, PostgreSQL, Redis
+- System design fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack**
+`Python` `FastAPI` `Django` `Docker` `Git` `PostgreSQL` `Linux`
+
+**Open to** Junior Python / Backend roles — remote or EU.
+
+📫 madjoe2005@proton.me
