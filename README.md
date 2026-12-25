@@ -8,6 +8,12 @@ MSc in Artificial Intelligence Systems (VNTU, 2026), BSc in Computer Networks (N
 - Python backends: FastAPI, Flask, PostgreSQL, MySQL
 - Network automation: SNMP, MikroTik RouterOS, Linux
 
+**At work** (media-technology company, name under NDA)
+- Own architecture, code review, CI/CD, infrastructure and incidents of a production content platform
+- Cut production errors from 110–136 to 3–9 a day with central logging, alerting and a morning triage
+- Replaced a paid task tracker with an in-house one: 6,347 items migrated with 0 discrepancies
+- CI runs 9,700+ tests per pull request against a throwaway copy of the production schema
+
 **Selected projects**
 
 | Project | What it is | What to look at |
